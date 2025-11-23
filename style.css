@@ -1,0 +1,39 @@
+body.home{
+    background-image: url("./assets/images/img1.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.navbar{
+    background-color:#5d6e6e ;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+.navbar a{
+      color:rgb(245, 245, 240);
+      text-decoration:none;
+      font-size:18px;
+    }
+    .navbar a:hover{color:#262123;}
+    h1{
+        text-align: center;
+        color: #635fb1;
+    }
+    body.about{
+        background-color:white;
+    }
+    h2{
+        text-align: center;
+        color: #635fb1;}
+        p{text-align: center;}
+.A {text-align: left;}
+    body.contact{
+        background-color: white;}
+    h3{color: black;text-align: center;}
+    strong{color: #5d6e6e;}
+
+
+
+
